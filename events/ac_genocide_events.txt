@@ -32,16 +32,12 @@ ac.30 = {
 				modifier = ac_genocide_en_route
 				days = 1825
 			}
-			change_county_control = -100
-			change_development_progress = monumental_development_progress_loss
-			if = {
-				limit = { development_towards_level_increase < monumental_development_progress_gain }
-				change_development_level = -2
-			}
+			change_control = { value = -100 }
+			change_development_level = -2
 		}
 
 		add_prestige = -200
-		remove_short_term_gold = 1000
+		remove_gold = 1000
 		add_piety = -200 
 		trigger_event = {
 			id = ac.31
@@ -104,7 +100,7 @@ ac.31 = {
 				days = 340
 			}
 		}
-		remove_short_term_gold = 200
+		remove_gold = 200
 		trigger_event = {
 			id = ac.32
 			days = 340
@@ -157,7 +153,7 @@ ac.32 = {
 	option = {
 		name = ac.32.a
 		add_piety = 100
-		remove_short_term_gold = 100 
+		remove_gold = 100 
 		trigger_event = {
 			id = ac.33
 			days = 340
@@ -241,7 +237,7 @@ ac.34 = {
 				has_county_modifier = ac_genocide_en_route	
 			}
 			remove_county_modifier = ac_genocide_en_route
-			change_county_control = 50
+			change_control = { value = 50 }
 			set_county_faith = root.faith
 			set_county_culture = root.culture
 		}		

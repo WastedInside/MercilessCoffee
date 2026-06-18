@@ -46,13 +46,13 @@ ac.20 = {
 				}
 			}
 
-			prisoner_of_war_capture_effect = {
+			imprison_character_effect = {
 				TARGET = this
 				IMPRISONER = root
 			}
 		}
 
-		add_dread = medium_dread_gain
+		add_dread = { value = medium_dread_gain }
 
 		every_vassal_or_below = {
 			trigger_event = ac.21
@@ -96,13 +96,13 @@ ac.20 = {
 				}
 			}
 
-			prisoner_of_war_capture_effect = {
+			imprison_character_effect = {
 				TARGET = this
 				IMPRISONER = root
 			}
 		}
 
-		add_dread = medium_dread_gain
+		add_dread = { value = medium_dread_gain }
 
 		every_vassal_or_below = {
 			trigger_event = ac.22
@@ -159,13 +159,13 @@ ac.20 = {
 				}
 			}
 
-			prisoner_of_war_capture_effect = {
+			imprison_character_effect = {
 				TARGET = this
 				IMPRISONER = root
 			}
 		}
 
-		add_dread = medium_dread_gain
+		add_dread = { value = medium_dread_gain }
 
 		every_vassal_or_below = {
 			trigger_event = ac.23
@@ -214,7 +214,7 @@ ac.19 = {
 			}
 		}
 
-		add_dread = major_dread_gain
+		add_dread = { value = major_dread_gain }
 		add_piety = 100
 
 		ai_chance = {
@@ -246,7 +246,7 @@ ac.19 = {
 			}
 		}
 
-		add_dread = major_dread_gain
+		add_dread = { value = major_dread_gain }
 
 		ai_chance = {
 			base = 0
@@ -282,7 +282,7 @@ ac.19 = {
 			}
 		}
 
-		add_dread = major_dread_gain
+		add_dread = { value = major_dread_gain }
 		add_piety = 100
 
 		ai_chance = {
@@ -323,7 +323,7 @@ ac.21 = {
 				}
 			}
 
-			prisoner_of_war_capture_effect = {
+			imprison_character_effect = {
 				TARGET = this
 				IMPRISONER = scope:actor
 			}
@@ -372,7 +372,7 @@ ac.22 = {
 				}
 			}
 
-			prisoner_of_war_capture_effect = {
+			imprison_character_effect = {
 				TARGET = this
 				IMPRISONER = scope:actor
 			}
@@ -428,7 +428,7 @@ ac.23 = {
 				}
 			}
 
-			prisoner_of_war_capture_effect = {
+			imprison_character_effect = {
 				TARGET = this
 				IMPRISONER = scope:actor
 			}

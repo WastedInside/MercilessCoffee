@@ -1,4 +1,4 @@
-﻿
+
 #####################################################################
 # EFFECT LIST
 #####################################################################
@@ -159,7 +159,7 @@ torture_interaction_actor_effect = {
 					}
 				}
 			}
-			add_dread = torture_interaction_massive_dread_gain
+			add_dread = { value = torture_interaction_massive_dread_gain }
 		}
 		else_if = {
 			limit = {
@@ -176,7 +176,7 @@ torture_interaction_actor_effect = {
 					}
 				}
 			}
-			add_dread = torture_interaction_major_dread_gain
+			add_dread = { value = torture_interaction_major_dread_gain }
 		}
 		else_if = {
 			limit = {
@@ -205,7 +205,7 @@ torture_interaction_actor_effect = {
 					}
 				}
 			}
-			add_dread = torture_interaction_medium_dread_gain
+			add_dread = { value = torture_interaction_medium_dread_gain }
 		}
 		else_if = {
 			limit = {
@@ -230,7 +230,7 @@ torture_interaction_actor_effect = {
 					}
 				}
 			}
-			add_dread = torture_interaction_minor_dread_gain
+			add_dread = { value = torture_interaction_minor_dread_gain }
 		}
 
 
@@ -333,7 +333,7 @@ illegal_imprisonment_dread_effect = {
 						scope:recipient = { tier_or_related_liege_tier_greater_or_equal_trigger = { TIER = tier_kingdom } }
 					}
 				}
-				add_dread = medium_dread_gain
+				add_dread = { value = medium_dread_gain }
 			}
 			else_if = {
 				limit = {
@@ -342,7 +342,7 @@ illegal_imprisonment_dread_effect = {
 						scope:recipient = { tier_or_related_liege_tier_equal_trigger = { TIER = tier_county } }
 					}
 				}
-				add_dread = minor_dread_gain
+				add_dread = { value = minor_dread_gain }
 			}
 		}
 	}
@@ -400,7 +400,7 @@ blind_and_castrate_actor_effect = {
 					scope:recipient = { tier_or_related_liege_tier_greater_or_equal_trigger = { TIER = tier_kingdom } } #Kingdom & empire
 				}
 			}
-			add_dread = major_dread_gain
+			add_dread = { value = major_dread_gain }
 		}
 		else_if = {
 			limit = {
@@ -409,10 +409,10 @@ blind_and_castrate_actor_effect = {
 					scope:recipient = { tier_or_related_liege_tier_equal_trigger = { TIER = tier_county } }
 				}
 			}
-			add_dread = medium_dread_gain
+			add_dread = { value = medium_dread_gain }
 		}
 		else = {
-			add_dread = minor_dread_gain
+			add_dread = { value = minor_dread_gain }
 		}
 	}
 }
@@ -1706,7 +1706,7 @@ offer_ward_interaction_effect = {
 		}
 		scope:actor = {
 			custom_tooltip = is_sent_to_university
-			remove_short_term_gold = monumental_gold_value
+			remove_gold = monumental_gold_value
 		}
 	}
 
@@ -1915,7 +1915,7 @@ offer_guardianship_interaction = {
 		}
 		scope:actor = {
 			custom_tooltip = is_sent_to_university
-			remove_short_term_gold = monumental_gold_value
+			remove_gold = monumental_gold_value
 		}
 	}
 
@@ -2255,7 +2255,7 @@ revoke_title_interaction_effect = {
 		if = {
 			limit = { scope:landed_title.tier = tier_county }
 			scope:landed_title = {
-				change_county_control = {
+				change_control = {
 					value = -30
 					if = {
 						limit = {
@@ -2449,7 +2449,7 @@ seek_indulgences_interaction_effect = {
 					}
 				}
 			}
-			pay_short_term_gold = {
+			pay_gold = {
 				target = scope:recipient
 				gold = seek_indulgences_major_criminal_trait_value
 			}
@@ -2469,7 +2469,7 @@ seek_indulgences_interaction_effect = {
 					}
 				}
 			}
-			pay_short_term_gold = {
+			pay_gold = {
 				target = scope:recipient
 				gold = seek_indulgences_medium_criminal_trait_value
 			}
@@ -2489,7 +2489,7 @@ seek_indulgences_interaction_effect = {
 					}
 				}
 			}
-			pay_short_term_gold = {
+			pay_gold = {
 				target = scope:recipient
 				gold = seek_indulgences_medium_criminal_trait_value
 			}
@@ -2509,7 +2509,7 @@ seek_indulgences_interaction_effect = {
 					}
 				}
 			}
-			pay_short_term_gold = {
+			pay_gold = {
 				target = scope:recipient
 				gold = seek_indulgences_medium_criminal_trait_value
 			}
@@ -2529,7 +2529,7 @@ seek_indulgences_interaction_effect = {
 					}
 				}
 			}
-			pay_short_term_gold = {
+			pay_gold = {
 				target = scope:recipient
 				gold = seek_indulgences_medium_criminal_trait_value
 			}
@@ -2549,7 +2549,7 @@ seek_indulgences_interaction_effect = {
 					}
 				}
 			}
-			pay_short_term_gold = {
+			pay_gold = {
 				target = scope:recipient
 				gold = seek_indulgences_minor_criminal_trait_value
 			}
@@ -2569,7 +2569,7 @@ seek_indulgences_interaction_effect = {
 					}
 				}
 			}
-			pay_short_term_gold = {
+			pay_gold = {
 				target = scope:recipient
 				gold = seek_indulgences_minor_criminal_trait_value
 			}
@@ -2589,7 +2589,7 @@ seek_indulgences_interaction_effect = {
 					}
 				}
 			}
-			pay_short_term_gold = {
+			pay_gold = {
 				target = scope:recipient
 				gold = seek_indulgences_minor_criminal_trait_value
 			}
@@ -2600,7 +2600,7 @@ seek_indulgences_interaction_effect = {
 			}
 		}
 		else = {
-			pay_short_term_gold = {
+			pay_gold = {
 				target = scope:recipient
 				gold = seek_indulgences_buy_piety_value
 			}
@@ -2621,7 +2621,7 @@ seek_indulgences_interaction_effect = {
 
 hof_ask_for_gold_interaction_effect = {
 	scope:recipient = {
-		pay_short_term_gold = {
+		pay_gold = {
 			target = scope:actor
 			gold = scope:actor.head_of_faith_gold_value
 		}

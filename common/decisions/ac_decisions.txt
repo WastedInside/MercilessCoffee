@@ -16,14 +16,7 @@
 						}
 					}
 				}
-				OR = {
-					has_realm_law = tribal_authority_1
-					has_realm_law = tribal_authority_2
-					has_realm_law = tribal_authority_3
-					has_realm_law = crown_authority_1
-					has_realm_law = crown_authority_2
-					has_realm_law = crown_authority_3
-				}
+				NOT = { has_realm_law_flag = tribal_authority }
 				is_ai = no
 			}
 		}
@@ -64,14 +57,7 @@
 						NOT = { faith = root.faith }
 					}
 				}
-				OR = {
-					has_realm_law = tribal_authority_1
-					has_realm_law = tribal_authority_2
-					has_realm_law = tribal_authority_3
-					has_realm_law = crown_authority_1
-					has_realm_law = crown_authority_2
-					has_realm_law = crown_authority_3
-				}
+				NOT = { has_realm_law_flag = tribal_authority }
 				is_ai = no
 			}
 		}
@@ -108,19 +94,10 @@
 				any_realm_county = {
 					OR = { 
 						NOT = { culture = root.culture }
-						NOT = { faith = root.faith }						
-					}	
+						NOT = { faith = root.faith }                          
+					} 
 				}
-				OR = {
-					has_realm_law = tribal_authority_0
-					has_realm_law = tribal_authority_1
-					has_realm_law = tribal_authority_2
-					has_realm_law = tribal_authority_3
-					has_realm_law = crown_authority_0
-					has_realm_law = crown_authority_1
-					has_realm_law = crown_authority_2
-					has_realm_law = crown_authority_3
-				}
+				NOT = { has_realm_law_flag = tribal_authority }
 				is_ai = no
 			}
 		}
