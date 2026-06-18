@@ -1,5 +1,5 @@
 spayed = {
-	index = 9753
+	index = 20000
 
 	attraction_opinion = -20
 

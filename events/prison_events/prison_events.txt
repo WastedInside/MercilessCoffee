@@ -1,4 +1,4 @@
-﻿namespace = prison
+namespace = prison
 
 
 #1001-1019 Torture

@@ -1,4 +1,4 @@
-﻿imprison_interaction = {
+imprison_interaction = {
 	interface_priority = 120
 	common_interaction = yes
 
@@ -23,7 +23,7 @@
 	on_decline_summary = imprison_decline_summary
 	
 	ai_potential = {
-		NOT = { has_realm_law = tribal_authority_0 }
+		NOT = { has_realm_law_flag = tribal_authority }
 		is_imprisoned = no
 	}
 
@@ -46,7 +46,7 @@
 			}
 		}
 		scope:actor = {
-			NOT = { has_realm_law = tribal_authority_0 }
+			NOT = { has_realm_law_flag = tribal_authority }
 		}
 
 		scope:actor = {
@@ -2217,7 +2217,7 @@ release_from_prison_interaction = {
 						limit = {
 							this.gold > 0
 						}
-						pay_short_term_gold = { target = scope:actor gold = this.gold }
+						pay_gold = { target = scope:actor gold = this.gold }
 					}
 					banish = yes				
 					add_opinion = {
@@ -2240,7 +2240,7 @@ release_from_prison_interaction = {
 						limit = {
 							this.gold > 0
 						}
-						pay_short_term_gold = { target = scope:actor gold = this.gold }
+						pay_gold = { target = scope:actor gold = this.gold }
 					}		
 					add_opinion = {
 						modifier = banished_me
@@ -2342,7 +2342,7 @@ release_from_prison_interaction = {
 							}
 						}
 						scope:actor = {
-							add_dread = minor_dread_loss
+							add_dread = { value = minor_dread_loss }
 							stress_impact = {
 								sadistic = medium_stress_impact_gain
 								callous = minor_stress_impact_gain

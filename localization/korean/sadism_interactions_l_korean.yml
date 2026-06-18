@@ -1,4 +1,4 @@
-﻿l_korean:
+l_korean:
  spay_interaction:0 "거세"
  spay_interaction_desc:0 "[recipient.GetShortUINameNoTooltip](을)를 [GetTrait('spayed').GetName( GetPlayer )] 특성 보유자로 만듭니다."
 

@@ -1,4 +1,4 @@
-﻿l_english:
+l_english:
  prison.1001.t:0 "Truth or Torment"
  prison.1001.start.desc:1 "My daydream comes to an abrupt end when the cell door is thrown open. The guard's silhouette is familiar, but the [actor.GetWomanMan] behind him... Oh. Oh no.\n\n"
  prison.1001.rack.desc:0 "[actor.GetTitledFirstName] straps me to the rack [actor.GetHerselfHimself], a pleased smirk on [actor.GetHerHis] lips. "I trust you have heard the others. The screams, the snapping of bones and sinews."

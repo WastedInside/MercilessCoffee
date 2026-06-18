@@ -58,12 +58,8 @@ ac.12 = {
 				modifier = recently_sacked_modifier
 				years = 10
 			}
-			change_county_control = -100
-			change_development_progress = monumental_development_progress_loss
-			if = {
-				limit = { development_towards_level_increase < monumental_development_progress_gain }
-				change_development_level = -2
-			}
+			change_control = { value = -100 }
+			change_development_level = -2
 			holder = {
 				add_opinion = {
 					modifier = razed_my_holding
@@ -106,12 +102,8 @@ ac.12 = {
 				modifier = recently_sacked_modifier
 				years = 10
 			}
-			change_county_control = -20
-			change_development_progress = medium_development_progress_loss
-			if = {
-				limit = { development_towards_level_increase < medium_development_progress_gain }
-				change_development_level = -1
-			}
+			change_control = { value = -20 }
+			change_development_level = -1
 			holder = {
 				add_opinion = {
 					modifier = looted_my_holding
@@ -125,7 +117,7 @@ ac.12 = {
 		trigger_event = { id = ac.14 }
 
 		root.capital_county = {
-			change_development_progress = major_development_progress_gain
+			change_development_level = 1
 		}
 
 		stress_impact = {
@@ -298,7 +290,7 @@ ac.10 = {
 	option = {
 		name = ac.10.d
 		capital_county = {
-			change_development_progress = 10
+			change_development_level = 1
 		}			
 	}
 }
@@ -338,7 +330,7 @@ ac.11 = {
 	option = {
 		name = ac.10.d
 		root.capital_county = {
-			change_development_progress = medium_development_progress_gain
+			change_development_level = 1
 		}			
 	}
 }

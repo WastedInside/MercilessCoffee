@@ -1,4 +1,4 @@
-﻿l_english:
+l_english:
  poison_interaction:0 "Poison"
  poison_interaction_desc:0 "As [recipient.GetShortUINameNoTooltip] is your prisoner, you may give the order to poison [recipient.GetShortUINameNoTooltip]. Thanks to the exotic poisons and toxins at your disposal,[recipient.GetSheHe] will live long enough to left your cell and not provoke any accusations towards you of murder. Still, [recipient.GetSheHe] will depart this world shortly and won't bother you anymore."
  rape_interaction:0 "Force yourself upon"
